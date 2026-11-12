@@ -126,7 +126,7 @@
   [domain :- schema/Str]
   (-> domain
       (string/lower-case)
-      (string/split #"\.")
+      (string/split #"\." -1)
       reverse))
 
 (schema/defn ^:always-validate new-domain :- ACE
