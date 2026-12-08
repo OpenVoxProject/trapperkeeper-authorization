@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.5.1](https://github.com/OpenVoxProject/trapperkeeper-authorization/tree/2.5.1) (2026-12-08)
+
+[Full Changelog](https://github.com/OpenVoxProject/trapperkeeper-authorization/compare/2.5.0...2.5.1)
+
+**Merged pull requests:**
+
+- Keep empty trailing labels when splitting domains [\#123](https://github.com/OpenVoxProject/trapperkeeper-authorization/pull/123) ([Sharpie](https://github.com/Sharpie))
+
 ## [2.5.0](https://github.com/OpenVoxProject/trapperkeeper-authorization/tree/2.5.0) (2026-11-03)
 
 [Full Changelog](https://github.com/OpenVoxProject/trapperkeeper-authorization/compare/2.4.1...2.5.0)
