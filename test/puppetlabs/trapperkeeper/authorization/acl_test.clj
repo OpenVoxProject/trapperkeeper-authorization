@@ -57,8 +57,10 @@
 
 (deftest test-fqdn
   (testing "match a similar PQDN"
-    (is (not (acl/match? (acl/new-domain :allow {:certname "spirit.mars.nasa.gov."}) {:certname "spirit.mars.nasa.gov"
-                                                                                      :extensions {}}))))
+    (is (not (acl/match? (acl/new-domain :allow {:certname "spirit.mars.nasa.gov"}) {:certname "spirit.mars.nasa.gov."
+                                                                                     :extensions {}})))
+    (is (not (acl/match? (acl/new-domain :allow {:certname "*.mars.nasa.gov"}) {:certname "spirit.mars.nasa.gov."
+                                                                                :extensions {}}))))
   (let [acl (acl/new-domain :allow {:certname "foo.test"})]
     (testing "exact certname matches are allowed"
       (is (acl/match? acl {:certname "foo.test" :extensions {}})))
